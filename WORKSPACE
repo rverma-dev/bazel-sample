@@ -137,9 +137,9 @@ gazelle_protobuf_extension_go_deps()
 #-----------------------------------------------------------------------------
 http_archive(
     name = "contrib_rules_jvm",
-    sha256 = "c15e2208094a3c2de41180c7f7612328c6720758c7c3e8bd8ead448f4048689c",
-    strip_prefix = "rules_jvm-9c590479bd2cf1afc2e51e5b5b7a1eb1212c2ab5",
-    url = "https://github.com/bazel-contrib/rules_jvm/archive/9c590479bd2cf1afc2e51e5b5b7a1eb1212c2ab5.zip",
+    sha256 = "85e1a35edb786c84a0113b7b409176ebb6dab8f3abb76a0334cb4049119aca76",
+    strip_prefix = "rules_jvm-dddc98483c8f9fdad9f93dd094eb9f52f1ed8cbf",
+    url = "https://github.com/bazel-contrib/rules_jvm/archive/dddc98483c8f9fdad9f93dd094eb9f52f1ed8cbf.zip",
 )
 
 load("@contrib_rules_jvm//:repositories.bzl", "contrib_rules_jvm_deps", "contrib_rules_jvm_gazelle_deps")
