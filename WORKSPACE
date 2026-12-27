@@ -121,9 +121,9 @@ compat_repositories()
 #-----------------------------------------------------------------------------
 http_archive(
     name = "build_stack_rules_proto",
-    sha256 = "16c93fe75314f21f8ef786f27668e2d796400950df1fcd7d249be426420405ac",
-    strip_prefix = "rules_proto-9bea22f9fe0bb81c9cbfa855e6bf979faa73f742",
-    urls = ["https://github.com/stackb/rules_proto/archive/9bea22f9fe0bb81c9cbfa855e6bf979faa73f742.tar.gz"],
+    sha256 = "42f99eadad32d32bcc46becbedf8cf59be1e5cfa8a51f6fbb15cf99442a9cd4f",
+    strip_prefix = "rules_proto-88aa563484d5b4afa49dff8b8fc3cc6d8bfa8d3e",
+    urls = ["https://github.com/stackb/rules_proto/archive/88aa563484d5b4afa49dff8b8fc3cc6d8bfa8d3e.tar.gz"],
 )
 
 register_toolchains("@build_stack_rules_proto//toolchain:prebuilt")
